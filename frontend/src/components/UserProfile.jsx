@@ -15,7 +15,7 @@ function UserProfile() {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await axios.get(`https://fullstack-tolu.onrender.comusers/user`, {
+        const res = await axios.get(`https://fullstack-tolu.onrender.com/users/user`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         console.log(res.data);
