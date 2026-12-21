@@ -15,7 +15,7 @@ function UserProfile() {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await axios.get(`http://localhost:2468/users/user`, {
+        const res = await axios.get(`https://fullstack-tolu.onrender.comusers/user`, {
           headers: { Authorization: `Bearer ${token}` },
         });
         console.log(res.data);
@@ -31,7 +31,7 @@ function UserProfile() {
 
   const deleteUser = async () => {
     try {
-      await axios.delete("http://localhost:2468/users/user/delete", {
+      await axios.delete("https://fullstack-tolu.onrender.comusers/user/delete", {
         headers: { Authorization: `Bearer ${token}` },
       });
       setMessage("User deleted");

@@ -15,7 +15,7 @@ function Update() {
         e.preventDefault();
         try {
             await axios.put(
-                `http://localhost:2468/users/user/role`,
+                `https://fullstack-tolu.onrender.comusers/user/role`,
                 { role },
                 { headers: { Authorization: `Bearer ${token}` } },
             );
